@@ -1,0 +1,139 @@
+/* Resetando estilos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Estilo do Header */
+header {
+    background: linear-gradient(135deg, #9b59b6, #8e44ad); /* Gradiente lilás */
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header .header-content h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header .header-content p {
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Estilo da seção de Imagem */
+.image-section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.profile-image {
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Seção Sobre mim */
+.about {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+.about h2 {
+    font-size: 28px;
+    color: #8e44ad;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Seção de Contato */
+.contato {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contato h2 {
+    font-size: 28px;
+    color: #8e44ad;
+    margin-bottom: 20px;
+}
+
+.contato p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.whatsapp-link {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.3s ease;
+}
+
+.whatsapp-link:hover {
+    background-color: #128C7E;
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    background-color: #8e44ad;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header .header-content h1 {
+        font-size: 28px;
+    }
+
+    .profile-image {
+        width: 200px;
+    }
+
+    .about h2, .contato h2 {
+        font-size: 24px;
+    }
+
+    .about p, .contato p {
+        font-size: 16px;
+    }
+
+    .whatsapp-link {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
